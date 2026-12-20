@@ -6,14 +6,16 @@ module.exports = {
   testEnvironment: "node",
   testMatch: ["**/generateRepoMap.filtering.test.ts"],
   maxWorkers: 1,
+  extensionsToTreatAsEsm: [".ts"],
   transform: {
     "^.+\\.ts$": [
       path.join(tools, "ts-jest", "dist", "index.js"),
       {
         isolatedModules: true,
         diagnostics: false,
+        useESM: true,
         tsconfig: {
-          module: "CommonJS",
+          module: "ESNext",
           target: "ES2022",
           esModuleInterop: true,
         },

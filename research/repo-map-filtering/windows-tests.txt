@@ -1,6 +1,6 @@
 jest.cmd : ts-jest[config] (WARN) 
-At line:2 char:302
-+ ... ypescript"; & "$env:TEST_TOOLS_ROOT\.bin\jest.cmd" --config "$base\co ...
+At line:2 char:477
++ ... g.test.ts"; & "$env:TEST_TOOLS_ROOT\.bin\jest.cmd" --config "$base\co ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (ts-jest[config] (WARN) :String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
@@ -9,8 +9,10 @@ At line:2 char:302
 "isolatedModules: true" in C:/Users/liyezheng/.copilot/session-state/9f31957d-7c38-46f3-af4a-b30c7b422d98/files/continu
 e-context-20261220/core/tsconfig.json instead, see https://www.typescriptlang.org/tsconfig/#isolatedModules
   
+(node:62228) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
 Test Suites: 1 passed, 1 total
 Tests:       4 passed, 4 total
 Snapshots:   0 total
-Time:        3.118 s
+Time:        2.236 s
 Ran all test suites.

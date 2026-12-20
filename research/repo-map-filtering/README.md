@@ -8,7 +8,9 @@ related documentation.
 
 Execute the actual baseline and patched TypeScript repository-map generator.
 The baseline is pinned to `5522c6f44ca0ac3528b37244818fbfa39b5af470`.
-The fix is `855d07ccf095ae7d11ce3dbe8250a8d9de24ce86`.
+The generator fix is `855d07ccf095ae7d11ce3dbe8250a8d9de24ce86`.
+Final feature head `0e9f0c22494bbc945507ba9d47418321e4ce7f1c` uses ESM
+module mocks in the regression tests, matching the core test runtime.
 Mock only the IDE/index inputs, paths and nonbinding pruning helper; use real
 filesystem streams. Four constructed language inputs (C++, Rust, Java, Python)
 each have mixed whole-file/signature, signature-only and whole-file-only
@@ -74,6 +76,7 @@ install tiktoken in a Python environment. Then run from the evidence directory:
 export TYPESCRIPT_PATH="$PWD/node_modules/typescript"
 export TEST_TOOLS_ROOT="$PWD/node_modules"
 export CONTINUE_CORE_DIR="/path/to/continue/core"
+export NODE_OPTIONS="--experimental-vm-modules"
 node experiment.cjs /path/to/continue maps.json
 python token_metrics.py maps.json metrics.json
 node node_modules/jest/bin/jest.js --config jest.config.cjs --runInBand
