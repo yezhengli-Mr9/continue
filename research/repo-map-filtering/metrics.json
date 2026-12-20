@@ -1,0 +1,224 @@
+{
+  "source_revision": "5522c6f44ca0ac3528b37244818fbfa39b5af470",
+  "input_sha256": "ec12831ef0885c8f251218e7a9dd1c83765b5dd64e3facbe84a89b1f318cd710",
+  "tiktoken": "0.14.0",
+  "metrics": [
+    {
+      "language": "C++",
+      "scenario": "mixed-whole-file",
+      "encoding": "cl100k_base",
+      "before_tokens": 951,
+      "after_tokens": 52,
+      "reduction_percent": 94.53207150368034,
+      "output_sha256": "84d7351ca07c59ca5dbd3a3645fdc6c517ae47c41736706e12237b292b1c5366"
+    },
+    {
+      "language": "C++",
+      "scenario": "signature-only",
+      "encoding": "cl100k_base",
+      "before_tokens": 52,
+      "after_tokens": 52,
+      "reduction_percent": 0.0,
+      "output_sha256": "84d7351ca07c59ca5dbd3a3645fdc6c517ae47c41736706e12237b292b1c5366"
+    },
+    {
+      "language": "C++",
+      "scenario": "whole-file-only",
+      "encoding": "cl100k_base",
+      "before_tokens": 941,
+      "after_tokens": 41,
+      "reduction_percent": 95.64293304994686,
+      "output_sha256": "ebe4fd6d1dbf398b9309c729a5e50b733597d892d6687560d00e229e397fab89"
+    },
+    {
+      "language": "Rust",
+      "scenario": "mixed-whole-file",
+      "encoding": "cl100k_base",
+      "before_tokens": 955,
+      "after_tokens": 55,
+      "reduction_percent": 94.24083769633508,
+      "output_sha256": "8296da61eae1d67bd6aac411193e25e161851646ea9387c4286eb6ef508fe9ce"
+    },
+    {
+      "language": "Rust",
+      "scenario": "signature-only",
+      "encoding": "cl100k_base",
+      "before_tokens": 55,
+      "after_tokens": 55,
+      "reduction_percent": 0.0,
+      "output_sha256": "8296da61eae1d67bd6aac411193e25e161851646ea9387c4286eb6ef508fe9ce"
+    },
+    {
+      "language": "Rust",
+      "scenario": "whole-file-only",
+      "encoding": "cl100k_base",
+      "before_tokens": 942,
+      "after_tokens": 41,
+      "reduction_percent": 95.64755838641189,
+      "output_sha256": "58d2dd91f9f54dcc7270c7c9b94e51478253b4b1ce0bb9b9aec1155aabd6a54d"
+    },
+    {
+      "language": "Java",
+      "scenario": "mixed-whole-file",
+      "encoding": "cl100k_base",
+      "before_tokens": 1027,
+      "after_tokens": 50,
+      "reduction_percent": 95.13145082765335,
+      "output_sha256": "8170e9fe339b393147943f0b9c79d7224dd609f18b1884bb60c63e34139973f7"
+    },
+    {
+      "language": "Java",
+      "scenario": "signature-only",
+      "encoding": "cl100k_base",
+      "before_tokens": 50,
+      "after_tokens": 50,
+      "reduction_percent": 0.0,
+      "output_sha256": "8170e9fe339b393147943f0b9c79d7224dd609f18b1884bb60c63e34139973f7"
+    },
+    {
+      "language": "Java",
+      "scenario": "whole-file-only",
+      "encoding": "cl100k_base",
+      "before_tokens": 1019,
+      "after_tokens": 41,
+      "reduction_percent": 95.97644749754662,
+      "output_sha256": "2db011f261102b7e967ebd7816b3df92d211d92301db64346627e2b7d288f81b"
+    },
+    {
+      "language": "Python",
+      "scenario": "mixed-whole-file",
+      "encoding": "cl100k_base",
+      "before_tokens": 1017,
+      "after_tokens": 46,
+      "reduction_percent": 95.47689282202556,
+      "output_sha256": "ff73621609891855f1181c8df200ee54947bffb3015bf3c7423324b465068ddd"
+    },
+    {
+      "language": "Python",
+      "scenario": "signature-only",
+      "encoding": "cl100k_base",
+      "before_tokens": 46,
+      "after_tokens": 46,
+      "reduction_percent": 0.0,
+      "output_sha256": "ff73621609891855f1181c8df200ee54947bffb3015bf3c7423324b465068ddd"
+    },
+    {
+      "language": "Python",
+      "scenario": "whole-file-only",
+      "encoding": "cl100k_base",
+      "before_tokens": 1013,
+      "after_tokens": 41,
+      "reduction_percent": 95.95261599210266,
+      "output_sha256": "0dfac4fa6f5827794db13614dbfcaf9e330062a95660f1541a0256192692cccd"
+    },
+    {
+      "language": "C++",
+      "scenario": "mixed-whole-file",
+      "encoding": "o200k_base",
+      "before_tokens": 951,
+      "after_tokens": 52,
+      "reduction_percent": 94.53207150368034,
+      "output_sha256": "84d7351ca07c59ca5dbd3a3645fdc6c517ae47c41736706e12237b292b1c5366"
+    },
+    {
+      "language": "C++",
+      "scenario": "signature-only",
+      "encoding": "o200k_base",
+      "before_tokens": 52,
+      "after_tokens": 52,
+      "reduction_percent": 0.0,
+      "output_sha256": "84d7351ca07c59ca5dbd3a3645fdc6c517ae47c41736706e12237b292b1c5366"
+    },
+    {
+      "language": "C++",
+      "scenario": "whole-file-only",
+      "encoding": "o200k_base",
+      "before_tokens": 941,
+      "after_tokens": 41,
+      "reduction_percent": 95.64293304994686,
+      "output_sha256": "ebe4fd6d1dbf398b9309c729a5e50b733597d892d6687560d00e229e397fab89"
+    },
+    {
+      "language": "Rust",
+      "scenario": "mixed-whole-file",
+      "encoding": "o200k_base",
+      "before_tokens": 955,
+      "after_tokens": 55,
+      "reduction_percent": 94.24083769633508,
+      "output_sha256": "8296da61eae1d67bd6aac411193e25e161851646ea9387c4286eb6ef508fe9ce"
+    },
+    {
+      "language": "Rust",
+      "scenario": "signature-only",
+      "encoding": "o200k_base",
+      "before_tokens": 55,
+      "after_tokens": 55,
+      "reduction_percent": 0.0,
+      "output_sha256": "8296da61eae1d67bd6aac411193e25e161851646ea9387c4286eb6ef508fe9ce"
+    },
+    {
+      "language": "Rust",
+      "scenario": "whole-file-only",
+      "encoding": "o200k_base",
+      "before_tokens": 942,
+      "after_tokens": 41,
+      "reduction_percent": 95.64755838641189,
+      "output_sha256": "58d2dd91f9f54dcc7270c7c9b94e51478253b4b1ce0bb9b9aec1155aabd6a54d"
+    },
+    {
+      "language": "Java",
+      "scenario": "mixed-whole-file",
+      "encoding": "o200k_base",
+      "before_tokens": 1027,
+      "after_tokens": 50,
+      "reduction_percent": 95.13145082765335,
+      "output_sha256": "8170e9fe339b393147943f0b9c79d7224dd609f18b1884bb60c63e34139973f7"
+    },
+    {
+      "language": "Java",
+      "scenario": "signature-only",
+      "encoding": "o200k_base",
+      "before_tokens": 50,
+      "after_tokens": 50,
+      "reduction_percent": 0.0,
+      "output_sha256": "8170e9fe339b393147943f0b9c79d7224dd609f18b1884bb60c63e34139973f7"
+    },
+    {
+      "language": "Java",
+      "scenario": "whole-file-only",
+      "encoding": "o200k_base",
+      "before_tokens": 1019,
+      "after_tokens": 41,
+      "reduction_percent": 95.97644749754662,
+      "output_sha256": "2db011f261102b7e967ebd7816b3df92d211d92301db64346627e2b7d288f81b"
+    },
+    {
+      "language": "Python",
+      "scenario": "mixed-whole-file",
+      "encoding": "o200k_base",
+      "before_tokens": 1017,
+      "after_tokens": 46,
+      "reduction_percent": 95.47689282202556,
+      "output_sha256": "ff73621609891855f1181c8df200ee54947bffb3015bf3c7423324b465068ddd"
+    },
+    {
+      "language": "Python",
+      "scenario": "signature-only",
+      "encoding": "o200k_base",
+      "before_tokens": 46,
+      "after_tokens": 46,
+      "reduction_percent": 0.0,
+      "output_sha256": "ff73621609891855f1181c8df200ee54947bffb3015bf3c7423324b465068ddd"
+    },
+    {
+      "language": "Python",
+      "scenario": "whole-file-only",
+      "encoding": "o200k_base",
+      "before_tokens": 1013,
+      "after_tokens": 41,
+      "reduction_percent": 95.95261599210266,
+      "output_sha256": "0dfac4fa6f5827794db13614dbfcaf9e330062a95660f1541a0256192692cccd"
+    }
+  ],
+  "limitations": "Actual baseline/patched repository-map source; isolated index/IDE fixtures, real filesystem writes; no pruning. Constructed regression inputs, not live parser or IDE/model quality measurements. Character-based budget is deliberately nonbinding; token counts are measured separately with real tokenizers."
+}
